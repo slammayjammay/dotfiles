@@ -18,6 +18,11 @@ echo -n "Copying 'editorconfig'..."
 cp -r ./config/editorconfig $HOME/.editorconfig
 echo "OK"
 
+echo -n "Copying 'kitty'..."
+mkdir -p $HOME/.config/kitty
+cp -r ./config/kitty.conf $HOME/.config/kitty/kitty.conf
+echo "OK"
+
 [[ ! -d $ME/dotfiles-node ]] && mkdir $ME/dotfiles-node
 [[ ! -d $ME/dotfiles-node/clipr ]] && git clone git@github.com:slammayjammay/clipr $ME/dotfiles-node/clipr
 
