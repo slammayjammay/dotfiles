@@ -15,9 +15,6 @@ alias ll="ls -alG"
 alias f="ag -l"
 alias ff="ag -g"
 alias clipr="$ME/dotfiles-node/clipr/clipr.js"
-alias cc="xsel -b"
-alias cget="xsel -b"
-alias cset="xsel -b"
 
 function _ak() {
 	while read -r line; do

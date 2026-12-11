@@ -45,3 +45,13 @@ $ sudo ln -s `which node` /usr/bin
 $ sudo ln -s `which npm` /usr/bin
 $ sudo ln -s `which ruby` /usr/bin
 ```
+
+## Clipboard
+
+Shell aliases expect `cget` and `cset` (`cc`) to exist.
+
+```sh
+alias cc="xsel -b"
+alias cget="xsel -b"
+alias cset="xsel -b"
+```
