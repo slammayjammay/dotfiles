@@ -4,7 +4,8 @@ First set the `$ME` env var to point to the this repo's containing directory.
 
 Then source both these:
 
-- in `$HOME/.zshrc`, source `$ME/dotfiles/shell/index.sh`
+- in `$HOME/.zshrc`, source `$ME/dotfiles/shell/rc.sh`
+- in `$HOME/.zshenv`, source `$ME/dotfiles/shell/env.sh`
 - in `$HOME/.vim/vimrc`, source `$ME/dotfiles/vim/index.vim`
 
 Lastly run `setup.sh` script.
