@@ -40,18 +40,6 @@ function ggb() {
 	git checkout `gb | grep -i $1`
 }
 
-function gitboy() {
-	is_git_repo=$(git rev-parse --is-inside-work-tree)
-
-	if [ $? != 0 ]; then
-		printf "$is_git_repo"
-		return 1;
-	fi
-
-	modified_files=`git diff --name-status --relative --diff-filter M | awk '{ print $2 }'`
-	pipe-boy "$modified_files" --banner.text GitBoy --banner.font Reverse --banner.horizontalLayout "controlled smushing"
-}
-
 function remote() {
 	remote=$(git remote -v | grep push | awk '{ print $2 }')
 	remote="${remote/git@/https://}"
